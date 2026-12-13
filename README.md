@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Surendra Kumar Y 👋
 
-<!--
-**SurendraKumarY/SurendraKumarY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lead Data Engineer | Databricks | Microsoft Azure**
 
-Here are some ideas to get you started:
+9+ years of experience (5+ years in Azure Databricks) engineering scalable cloud-native Lakehouse platforms, Medallion Architecture pipelines, Dimensional Models (SCD Type 2 & Type 4 Audit), and automated Azure DevOps CI/CD workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Portfolio & Interactive Resume:** [https://surendrakumary.github.io](https://surendrakumary.github.io)
+
+---
+
+### 🛠️ Core Tech Stack
+- **Lakehouse & Big Data:** Azure Databricks, Delta Lake, Unity Catalog, Lakeflow (Declarative Pipelines), Liquid Clustering, Predictive Optimization, Auto Loader, Structured Streaming, Databricks Asset Bundles (DABs), Photon
+- **Cloud & Orchestration:** Microsoft Azure, Azure Data Factory (ADF), ADLS Gen2, Apache Kafka, Logic Apps, Azure Key Vault
+- **Languages:** Python, PySpark, Spark SQL, SQL
+- **Analytics & DevOps:** Power BI, Materialized Views, Azure DevOps (CI/CD)
+
+### 🏆 Certifications
+- Databricks Certified Data Engineer Professional
+- Databricks Certified Data Engineer Associate
+- Databricks Certified Generative AI Engineer Associate
+- Microsoft Certified: Power BI Data Analyst Associate
+
+### 📫 Connect With Me
+- **Portfolio:** [surendrakumary.github.io](https://surendrakumary.github.io)
+- **LinkedIn:** [linkedin.com/in/surendra-kumar-y](https://www.linkedin.com/in/surendra-kumar-y/)
+- **Email:** surendra11884@gmail.com
